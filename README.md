@@ -81,7 +81,8 @@ cd business-listings-dashboard
 
 ### Backend Setup
 
-```bash
+From the project root:
+
 cd backend
 
 python -m venv venv
@@ -90,14 +91,15 @@ source venv/bin/activate
 
 pip install -r requirements.txt
 
-uvicorn main:app --reload
-```
+Then return to the project root and start the backend:
+
+cd ..
+
+uvicorn backend.main:app --reload
 
 Backend runs at:
 
-```
 http://127.0.0.1:8000
-```
 
 ---
 
